@@ -16,4 +16,4 @@
 *stream관련
 *.filter(i->i%2==1) 거름기
 *.map(i-> i*i) 매칭기 (바꾸기)
-.collect(Collectors.toList()); 모으기 원하는 컬랙션 개체로 리턴
+*.collect(Collectors.toList()); 모으기 원하는 컬랙션 개체로 리턴
