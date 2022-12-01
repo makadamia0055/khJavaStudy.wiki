@@ -17,3 +17,6 @@
 * .filter(i->i%2==1) 거름기
 * .map(i-> i*i) 매칭기 (바꾸기)
 * .collect(Collectors.toList()); 모으기 원하는 컬랙션 개체로 리턴
+
+* class .getDeclaredConstructors(); 클래스에 정의된 생성자Constructor 들을 []로 리턴
+* class .getMethods(); 클래스에 정의된 매서드Method들을 []로 리턴 300제 65번
