@@ -27,3 +27,4 @@
 * Stack 레퍼런스
 * heap 해시코드
 * heap의 풀(pool)
+* String Pool https://sabarada.tistory.com/137
