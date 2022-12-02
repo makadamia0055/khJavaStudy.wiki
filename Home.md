@@ -20,3 +20,10 @@
 
 * class .getDeclaredConstructors(); 클래스에 정의된 생성자Constructor 들을 []로 리턴
 * class .getMethods(); 클래스에 정의된 매서드Method들을 []로 리턴 300제 65번
+
+22-12-02
+-------------------
+* 공부하다가 나온 키워드 정리
+* Stack 레퍼런스
+* heap 해시코드
+* heap의 풀(pool)
