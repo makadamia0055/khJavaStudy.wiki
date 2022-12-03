@@ -30,3 +30,10 @@
 * String Pool https://sabarada.tistory.com/137  https://2jinishappy.tistory.com/293
 
 https://gist.github.com/ihoneymon/652be052a0727ad59601
+
+22-12-03
+---------------------
+공부하다가 나온 키워드 정리
+CBV(값 복사)
+mutabla / immutable https://bluishhot-star.tistory.com/22
+java 에서 String은 immutable
