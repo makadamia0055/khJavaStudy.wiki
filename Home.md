@@ -37,3 +37,9 @@ https://gist.github.com/ihoneymon/652be052a0727ad59601
 CBV(값 복사)
 mutabla / immutable https://bluishhot-star.tistory.com/22
 java 에서 String은 immutable
+
+
+22-12-10
+---------------------------
+클래스 내부에서 로컬 변수(필드)를 로컬 클래스(클래스 내부의 클래스)에서 사용할 경우 로컬변수는 final 특성을 가지게 된다. 
+아마도 함수적인 지향 때문에 그러한 것 같다.
