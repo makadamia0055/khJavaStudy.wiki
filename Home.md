@@ -56,6 +56,11 @@ this => B
 22-12-21
 ----------------------------------------------------
 sql trigger
+mysql 기준으로 trigger에서 new데이터 수정 자체를 막는 기능은 없는 것 같다(선생님 찾아본 결과)
+after에서는 new데이터에 수정이 불가능하지만
+before에서는 new데이터에 수정이 가능하다고 한다.
+
+
 https://girrr.tistory.com/126
 https://inpa.tistory.com/entry/MYSQL-%F0%9F%93%9A-%ED%8A%B8%EB%A6%AC%EA%B1%B0
 https://vvshinevv.tistory.com/42
