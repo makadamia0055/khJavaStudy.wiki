@@ -57,3 +57,4 @@ this => B
 ----------------------------------------------------
 sql trigger
 https://girrr.tistory.com/126
+https://inpa.tistory.com/entry/MYSQL-%F0%9F%93%9A-%ED%8A%B8%EB%A6%AC%EA%B1%B0
