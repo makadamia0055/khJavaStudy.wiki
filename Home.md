@@ -52,3 +52,8 @@ class A{
 A.this => 바깥 A
 this => B
 }
+
+22-12-21
+----------------------------------------------------
+sql trigger
+https://seung.tistory.com/entry/MySQL-%ED%8A%B8%EB%A6%AC%EA%B1%B0Trigger-%EC%82%AC%EC%9A%A9%EB%B2%95
