@@ -68,3 +68,7 @@ https://vvshinevv.tistory.com/42
 22-12-22
 -----------------------------------------------------
 mysql에서 지역변수의 초기화를 default 에서 프로시저의 매개변수을 가지고 시도해봤는데 제대로 되지 않았다. 아마 로딩 되는 시점의 차이가 있어서 안되는 것 같다.
+
+https://dev.mysql.com/doc/refman/8.0/en/stored-program-variables.html
+
+문법에서 막아놨다고 함.
