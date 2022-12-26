@@ -72,3 +72,7 @@ mysql에서 지역변수의 초기화를 default 에서 프로시저의 매개�
 https://dev.mysql.com/doc/refman/8.0/en/stored-program-variables.html
 
 문법에서 막아놨다고 함.
+
+22-12-26
+---------------------------------------------------------
+https://junghyungil.tistory.com/96
