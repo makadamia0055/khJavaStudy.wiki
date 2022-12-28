@@ -76,3 +76,9 @@ https://dev.mysql.com/doc/refman/8.0/en/stored-program-variables.html
 22-12-26
 ---------------------------------------------------------
 https://junghyungil.tistory.com/96
+
+
+22-12-28
+---------------------------------------------
+https://leeheefull.tistory.com/m/40
+java mutual 에 대한 상세
