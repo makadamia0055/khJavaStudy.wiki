@@ -81,4 +81,4 @@ https://junghyungil.tistory.com/96
 22-12-28
 ---------------------------------------------
 https://leeheefull.tistory.com/m/40
-java mutual 에 대한 상세
+java 이뮤터블 에 대한 상세
