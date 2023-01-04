@@ -95,3 +95,9 @@ https://st-lab.tistory.com/41?category=830901
 23-01-03
 ----------------------------------------------------
 https://m.boostcourse.org/ 강의 사이트들
+
+23-01-04
+-----------------------------------------------------
+css에서 table>tr 부모 자식관계 성립 안함. 
+table의 자식으로는 thead, tbody, tfoot만 존재. 이걸 안써도 직계 자식은 쟤네 뿐인걸 보면 생략되어도 존재한다고 치는듯.
+https://seulbinim.github.io/WSA/table.html
